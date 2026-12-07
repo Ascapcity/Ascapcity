@@ -41,3 +41,16 @@ A standalone browser player for synchronized video annotations across multiple d
 
 It supports automatic format detection for JSON, JSONL, CSV, and TSV files, temporal intervals, timestamps, frame indices, bounding boxes, relations, and English drag-and-drop upload. The player runs entirely in the browser without a backend.
 <!-- unified-player:end -->
+
+<!-- video-action-draft-reviewer:start -->
+🔥🔥🔥
+## 🎬 Studio Video Action Draft Reviewer
+
+### [Video Action Draft Reviewer](https://github.com/Ascapcity/Video-Action-Draft-Reviewer)
+
+A standalone browser workbench for reviewing and refining action annotations against local video. It runs from a single HTML file with no backend and offers **Cinema Dark** and **Daylight Studio** themes.
+
+✨ Try the built-in **30 fps live assembly demo**, or bring your own footage. Zoom the **NLE timeline from 1x to 16x**, drag interval edges to trim actions, and spot failed scan windows by their hatched bands.
+
+⚡ Jump to actions with the `⌘K` command palette, normalize labels in batches, and promote deferred observations to action intervals. Edits auto-save in the browser, and one-click JSON and CSV exports let you take the results with you.
+<!-- video-action-draft-reviewer:end -->
